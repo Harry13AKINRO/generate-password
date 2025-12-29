@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="password.png">
+    <title>Générateur de mots de passe</title>
+</head>
+<body>
+    <section class="inputBox">
+        <h2 title="Générateur de mots de passe">Générateur de mots de passe</h2>
+        <div class="passwordBox">
+            <input type="text" title="Mot de passe" id="password" readonly>
+        </div>
+        <div class="buttons">
+            <button onclick="getPassword()">Générer</button>
+            <button id="copy" onclick="copyMdp()">Copier</button>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
